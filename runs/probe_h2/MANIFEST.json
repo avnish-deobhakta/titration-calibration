@@ -1,0 +1,17 @@
+{
+  "utc": "20261101T225024Z",
+  "harness": "h2",
+  "code_sha256": {
+    "h2/clients.py": "e4ac0cf634676a35da021d2f817b41751b9f4c1edf9b181ec5ba5acc017fdc41",
+    "h2/run.py": "bdd4d767cac774f0dceb867af273ad63c568d5a2fc6243c45c098c3b72c2ecaa",
+    "h2/probe_report.py": "a0b879a1e15fb64f58f25f86631db7bb683b0a6a47e51f50e12e1590c43de353"
+  },
+  "inputs_sha256": {
+    "cases_pilot.jsonl": "a531f5a4c80b22b3a43807848a08d08f85b5dd635b328fe484cbf35cb71abd39",
+    "results_pilot.jsonl": "3a013f3be524a34d5009567c4834e035b3b300523a149955980730f9d05dd104"
+  },
+  "outputs_sha256": {
+    "results_probe_high.jsonl": "8279af867f85979a41d3047067969c20818b8a6d433b6a4cff7ab70fa068d47a",
+    "probe_report.md": "2a4cc18c1a397a2ed6e9467a85b618b63d1f1f0f548ca663a3dd3af834cc28c6"
+  }
+}

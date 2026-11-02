@@ -1,0 +1,22 @@
+{
+  "utc": "20261101T181840Z",
+  "version": "v3",
+  "code_sha256": {
+    "v3/ddx.py": "04a5fb7449a30a3a163024e1193d013c3be59a3ea3473261d3691e7240806c13",
+    "v2/posterior.py": "d15ff2ef1aec1d1cf58187c93d9c29621918e465dc2b0928bed6d7200b481002",
+    "v2/titration.py": "c6aaed15703c216d210580a1b133e508f7200a7caa1a18745b4515a3a759b7de",
+    "v1/step0.py": "f18e883ccf6942a7be83c5c35fa43cb49c3a7c48f9f288ba47758ca344fafc89"
+  },
+  "data_sha256": {
+    "release_evidences.json": "281c78b044ae60514e28ecc9052d08a8225dd3e2db3f00f8788b99c47b05e0c0",
+    "release_conditions.json": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890",
+    "release_train_patients.zip": "174ae1d56f36a15b7144838ecd214e1e1748a5369fc90c559529b6dc6ecfb218",
+    "release_validate_patients.zip": "625a96855becf0efe5da339fd3d440aa99597d48f784957a97dacc3fceaa7e40"
+  },
+  "outputs_sha256": {
+    "step0_metrics.json": "ee1d1b6418c6ddf34c9c2c75c3a319d7bee6b78b0773ad034d9de81a68052eec",
+    "step0_rows.jsonl": "e97849645bf9562382f9ce46d377d30b89b5eae47bb4670371326bdc5b3321c1",
+    "step0_report.md": "0926b7f1cdb8c3c1a943ad2664e9b2e8d322c7542d9393820618032689d4db5c",
+    "step0_examples.md": "5d6b1e593fb64881eb940d16078708174bbaba25c41481bbc895b4fb21b74794"
+  }
+}
