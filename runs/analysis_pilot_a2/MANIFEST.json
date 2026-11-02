@@ -1,0 +1,31 @@
+{
+  "utc": "20261102T024126Z",
+  "version": "a2",
+  "code_sha256": {
+    "a2/analyze.py": "7efd23ead63d6d2e57f9f4cc56b2becb77e42b870ccd997ac1ed9daed1f9e889"
+  },
+  "inputs_sha256": {
+    "cases_pilot.jsonl": "a531f5a4c80b22b3a43807848a08d08f85b5dd635b328fe484cbf35cb71abd39",
+    "cases_pilot.jsonl.net.jsonl": "7b71210087b37c20fe11ad08248d0e9ebd0625d201ebe6310468020ad5bc5d8b",
+    "release_conditions.json": "56edf4682d8e86a4209fc3a33932e50ce03d1cc1fecc326c26d5ef8fa5c24890",
+    "results_pilot.jsonl": "3a013f3be524a34d5009567c4834e035b3b300523a149955980730f9d05dd104",
+    "results_probe_high.jsonl": "8279af867f85979a41d3047067969c20818b8a6d433b6a4cff7ab70fa068d47a"
+  },
+  "outputs_sha256": {
+    "log_fill.txt": "45e71f7004c34e193f9dca1d972402fa2bc7baa8731f3d08888c2ab430182d61",
+    "analysis_nb_fill.json": "68a457e0dc678d337921fae45704a909397589cbb075178f113b292804ccd4ec",
+    "analysis_nb_fill.md": "45e71f7004c34e193f9dca1d972402fa2bc7baa8731f3d08888c2ab430182d61",
+    "per_case_level_nb_fill.csv": "a8879ea0d9dc79e7938558462c719265cd03f3f17b8c034f986c85705b1297a7",
+    "log_net.txt": "2dc3895ad09bb520177a363cd4f9ef4ada275856d6526f2030ff7f70daca919c",
+    "analysis_net_drop.json": "ffeeb9cf15a2cb36bdcccc0c247d4613e6f1504d32538382bfb45d2d1ecfe8a2",
+    "analysis_net_drop.md": "2dc3895ad09bb520177a363cd4f9ef4ada275856d6526f2030ff7f70daca919c",
+    "per_case_level_net_drop.csv": "f6c311c804a40519c04a73b4e70065046e0e32e1713c7e77bb4883d55e0a8f2f",
+    "log_exact.txt": "2a6ed9d88f626563ff12193e437349c244c92c1724981f328e8ac1b0075a7bc7",
+    "analysis_exact_drop.json": "f56800264a3e9eaf7a1779604970d95e809fd59786c533202f7359b39e6e42c2",
+    "analysis_exact_drop.md": "779a6159036fb558be989411a347beadf40f325df4a3bc78f2800881e3a6436d",
+    "per_case_level_exact_drop.csv": "8d394b20a5a6d2a9ea61001fa85af02eec8d400bb05dd40e56e3c3d15acbc6c4",
+    "analysis_nb_drop.json": "407cbfa8c63b371fe432370a40f9839a32e1f069cd9efcd9efbe8c119bf669d7",
+    "analysis_nb_drop.md": "fec998a50f4c8c42f069d0895e3d085b3415e0815c73574131f1f2b7d571ae9d",
+    "per_case_level_nb_drop.csv": "a8879ea0d9dc79e7938558462c719265cd03f3f17b8c034f986c85705b1297a7"
+  }
+}
