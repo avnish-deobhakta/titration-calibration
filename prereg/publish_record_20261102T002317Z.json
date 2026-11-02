@@ -1,0 +1,12 @@
+{
+  "utc": "20261102T002317Z",
+  "github": "https://github.com/avnish-deobhakta/titration-calibration",
+  "tag": "prereg-v1",
+  "commit": "ff7f82b9a700f38de50f06b58da21d28416eabcd",
+  "osf_project": "https://osf.io/2dmhs/",
+  "uploaded_sha256": {
+    "preregistration_v1_registered.md": "44333e7dafb333c61d68d6384dd9bfc21f3130114b9b5333dfadfb6d8f0002b1",
+    "titration-calibration-prereg-v1.zip": "510ac63521865795a8427459f6e6d08a820400b14594ae1e247c8e22ffe7a490",
+    "MANIFEST_sha256.txt": "8aab392b74616b529a0b4fa77562489d69906ff3c12f42153bf7d4313374585b"
+  }
+}

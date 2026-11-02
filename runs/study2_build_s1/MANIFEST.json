@@ -1,0 +1,21 @@
+{
+  "utc": "20261102T150532Z",
+  "code_sha256": {
+    "h2/clients.py": "e4ac0cf634676a35da021d2f817b41751b9f4c1edf9b181ec5ba5acc017fdc41",
+    "s1/clients2.py": "a9deabeebf3483cdaf5f18006368a1ce4bc082283f1311f520ecfb3740ded1a5",
+    "s1/build_study2.py": "a6abf599ca9075e943e3aff2a4f8fc7bcaea7c368ce834cc704758c697c06f19"
+  },
+  "outputs_sha256": {
+    "test/extraction_log.jsonl": "866e252a6e66a36320e6ce5af9a2932abfed6657cdfbd0798fb3a277112fb401",
+    "test/cases_s2.jsonl": "16d06d0ddb3942192b286ad7e813037cd62db5a1c779dea816235e8cbbba8ac1",
+    "test/review_sheet.csv": "534ab9369c61396a16f89ecf7a2c7214e9ec935d103d44ef512fcf8c4bf729c6",
+    "test/build_report.md": "3b178b63643c141fd908ac38d010cea697c5e8d68a119a4d48628175f238c030",
+    "test/build_meta.json": "b528bdf1bf27dca926ecae3930c01d3a6ba38564d6f8e18095de4a1b7a80c651",
+    "test/review_sheet.xlsx": "69619239a1acc042e8dc51a9dfe8fb4a625f9175a34e328199df7abf2aa2f999",
+    "pilot/extraction_log.jsonl": "c7c9211d875b4d2d5dbfd47dd0fc78432aee2390192b4c92f112a20d0b041733",
+    "pilot/cases_s2.jsonl": "8134006c3ab7b006bed32bd77d764c2ccbd893b38831580fa3eabdfcf89d0ec5",
+    "pilot/review_sheet.csv": "0e9723767714b96bdbbcbfd286306e1e83d59e5281fb22b947e178a62f9e6e9d",
+    "pilot/build_report.md": "ba482ee8a52f1e327784e0588b8366b3e7f441144dd2fc57b1add6d0c6f5b5a2",
+    "pilot/build_meta.json": "940770bdd57839863b9707b2ab4e18d452d85120c183480cff6cbc77536078b3"
+  }
+}

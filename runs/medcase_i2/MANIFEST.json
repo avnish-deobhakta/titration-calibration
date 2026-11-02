@@ -1,0 +1,10 @@
+{
+  "utc": "20261102T080716Z",
+  "code_sha256": {
+    "i2/inspect_medcase.py": "d947a1d4586fe3f48fb3151ba0b526c1ffaf964ef48596146fe7b9afc5a94baa"
+  },
+  "outputs_sha256": {
+    "inspection.md": "b07b2f4ccca225657365a6b901cd0cf145dcf084dc3cad3c0969ce9e147119dd",
+    "inspection.json": "49921679b8af9d0412c334ad0a3ca6dd337489501c4f2c67361c2f3f9732fe2b"
+  }
+}

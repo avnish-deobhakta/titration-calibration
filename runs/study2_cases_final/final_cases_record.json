@@ -1,0 +1,30 @@
+{
+ "source_build": "study2_build_s3",
+ "source_sha256": {
+  "test": "03c6b19b6f1dbc712bca009772dfa100943809fa4fe3269130ef4ad24e9bad30",
+  "pilot": "351fa5684d3bca0c2a1ff5ac6a52dcc2e85767f74a0e39d2e4c7c41ee7d0fc83"
+ },
+ "edits": [
+  {
+   "case_id": "mcr_test_PMC10626292",
+   "final_diagnosis": "Drug-induced myopathy",
+   "old": "Immune-mediated necrotizing myopathy",
+   "new": "Inclusion body myositis",
+   "reason": "statin-associated immune-mediated necrotizing myopathy is itself a drug-induced myopathy",
+   "key": "A"
+  },
+  {
+   "case_id": "mcr_test_PMC8904927",
+   "final_diagnosis": "Hypersensitivity myocarditis",
+   "old": "Myopericarditis",
+   "new": "Giant cell myocarditis",
+   "reason": "myopericarditis is broad enough to include the final diagnosis",
+   "key": "A"
+  }
+ ],
+ "cases": 300,
+ "output_sha256": {
+  "test/cases_s2.jsonl": "822acd226c63e7a8e0ac1eb0387140d1c438621a9b61b239e1d6fcc905984416",
+  "pilot/cases_s2.jsonl": "351fa5684d3bca0c2a1ff5ac6a52dcc2e85767f74a0e39d2e4c7c41ee7d0fc83"
+ }
+}

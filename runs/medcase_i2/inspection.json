@@ -1,0 +1,108 @@
+{
+ "dataset": "zou-lab/MedCaseReasoning",
+ "split_loaded": "test",
+ "columns": [
+  "Unnamed: 0",
+  "pmcid",
+  "title",
+  "journal",
+  "article_link",
+  "publication_date",
+  "text",
+  "case_prompt",
+  "diagnostic_reasoning",
+  "final_diagnosis"
+ ],
+ "cases": 897,
+ "sentences": {
+  "n": 897,
+  "mean": 11.842809364548495,
+  "median": 11.0,
+  "p10": 7.0,
+  "p90": 17.0,
+  "min": 1.0,
+  "max": 28.0
+ },
+ "characters": {
+  "n": 897,
+  "mean": 1497.6744704570792,
+  "median": 1462.0,
+  "p10": 998.6,
+  "p90": 2032.6,
+  "min": 586.0,
+  "max": 3333.0
+ },
+ "cases_with_sentences": {
+  "4": 895,
+  "6": 877,
+  "8": 796,
+  "10": 635,
+  "15": 198
+ },
+ "diagnosis_in_presentation_exact": 59,
+ "diagnosis_words_all_in_presentation": 92,
+ "reasoning_names_alternatives": 767,
+ "distinct_diagnoses": 783,
+ "most_common_diagnoses": [
+  [
+   "sarcoidosis",
+   11
+  ],
+  [
+   "tuberculosis",
+   6
+  ],
+  [
+   "acute disseminated encephalomyelitis",
+   5
+  ],
+  [
+   "eosinophilic myocarditis",
+   5
+  ],
+  [
+   "leiomyosarcoma",
+   4
+  ],
+  [
+   "igg4 related disease",
+   4
+  ],
+  [
+   "hemophagocytic lymphohistiocytosis",
+   4
+  ],
+  [
+   "dress syndrome",
+   3
+  ],
+  [
+   "multiple sclerosis",
+   3
+  ],
+  [
+   "solitary fibrous tumor",
+   3
+  ],
+  [
+   "diabetic myonecrosis",
+   3
+  ],
+  [
+   "germinoma",
+   3
+  ],
+  [
+   "rosai dorfman disease",
+   3
+  ],
+  [
+   "histoplasmosis",
+   3
+  ],
+  [
+   "constrictive pericarditis",
+   3
+  ]
+ ]
+}

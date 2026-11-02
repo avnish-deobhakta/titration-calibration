@@ -1,0 +1,47 @@
+{
+ "split": "val",
+ "rows": 500,
+ "too_short": 129,
+ "diagnosis_verbatim": 19,
+ "prefiltered": 352,
+ "extraction_attempts": 32,
+ "unparseable_extractions": 0,
+ "ineligible_after_extraction": 0,
+ "cases": 30,
+ "answer_removed": 4,
+ "sequential": 10,
+ "probe": 10,
+ "alternatives_per_case": {
+  "2": 3,
+  "3": 7,
+  "4": 8,
+  "5": 6,
+  "6": 6
+ },
+ "options_per_case_mean": 6.033333333333333,
+ "prompts_per_case": {
+  "7": 5,
+  "8": 25
+ },
+ "independent_prompts_per_system": 235,
+ "dropped_candidates": {
+  "over 6": 7,
+  "duplicate": 2
+ },
+ "extractor": "claude-sonnet-5-5",
+ "extractor_tokens": {
+  "input": 20150,
+  "output": 3794
+ },
+ "seed": 20261102,
+ "review_rows": 30,
+ "files": {
+  "cases_s2.jsonl": "8134006c3ab7b006bed32bd77d764c2ccbd893b38831580fa3eabdfcf89d0ec5",
+  "review_sheet.csv": "0e9723767714b96bdbbcbfd286306e1e83d59e5281fb22b947e178a62f9e6e9d",
+  "extraction_log.jsonl": "c7c9211d875b4d2d5dbfd47dd0fc78432aee2390192b4c92f112a20d0b041733"
+ },
+ "code": {
+  "build_study2.py": "a6abf599ca9075e943e3aff2a4f8fc7bcaea7c368ce834cc704758c697c06f19",
+  "clients2.py": "a9deabeebf3483cdaf5f18006368a1ce4bc082283f1311f520ecfb3740ded1a5"
+ }
+}

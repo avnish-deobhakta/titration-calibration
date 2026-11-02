@@ -1,0 +1,23 @@
+{
+  "utc": "20261102T154557Z",
+  "code_sha256": {
+    "h2/clients.py": "e4ac0cf634676a35da021d2f817b41751b9f4c1edf9b181ec5ba5acc017fdc41",
+    "s2/clients2.py": "f17d78b39d4d207a4e2736cc5d136524f1f32238d4e8a6695fe82b23cf50001f",
+    "s2/build_study2.py": "175d0536ab00062b71083c24863875ec4cd8ff929a1f159335368ea7b6d40743"
+  },
+  "outputs_sha256": {
+    "test/extraction_log.jsonl": "0f5e30271eef7d98331cc03a7a35f1949930f7be2ec4adfd64947d0a2187809c",
+    "test/generation_log.jsonl": "b4e48e55239b8b37b10893a13a7348c1e6acf98924d2ff2e34de306ea22940ca",
+    "test/cases_s2.jsonl": "3eccdb648e3e5b8e538efc13970d596ff85971e24cad20a87dac515516a01b27",
+    "test/review_sheet.csv": "b6da1ef393a93a9908081dc1adaa3ccf09d3da4461a51ec6afcf3259064f5dbc",
+    "test/build_report.md": "e80cdb791e742a5d9e32ee5baec6208a57e506dd16dd224d4ddb381c50cfb9f7",
+    "test/build_meta.json": "385cc71db976f4de4f88cce0e1072aebdfb37c8717698c0a607f37fa32cdf1fd",
+    "test/review_sheet.xlsx": "3f8d201539e34021c2bab270fab20e283e760e3cd17cdd52b0e235872434a568",
+    "pilot/extraction_log.jsonl": "2d0021beb9bf4c9d115c3ffb15661a58dc05d4792bd3f9d047da03d4233f1fb1",
+    "pilot/generation_log.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pilot/cases_s2.jsonl": "351fa5684d3bca0c2a1ff5ac6a52dcc2e85767f74a0e39d2e4c7c41ee7d0fc83",
+    "pilot/review_sheet.csv": "35c551a7411da409be619c6977e65215f8fa89cf5985d842a999ce76a74f259a",
+    "pilot/build_report.md": "880cd52976e2813bd981c46c8ec102fcc78bcadf99ad37d15df944f9979ee2e3",
+    "pilot/build_meta.json": "8f32ce2383a2371203f621ba9721e266154e6d4ab80746f38abb4480776ac5f6"
+  }
+}
